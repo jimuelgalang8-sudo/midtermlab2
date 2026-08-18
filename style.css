@@ -1,0 +1,124 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.hero {
+  min-height: 600px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+
+  background-size: cover;
+  background-position: center;
+
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  margin-bottom: 20px;
+}
+
+.carousel-image {
+  height: 450px;
+  object-fit: cover;
+}
+
+.destination-card {
+  border: none;
+
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.destination-card img {
+  height: 220px;
+
+  object-fit: cover;
+
+  transition: 0.3s;
+}
+
+.destination-card:hover img {
+  transform: scale(1.05);
+}
+
+.category-section {
+  background-color: #e9ecef;
+}
+
+.category-box {
+  background-color: white;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+}
+
+.category-box:hover {
+  transform: translateY(-5px);
+}
+
+.about-box {
+  background-color: #e9ecef;
+
+  border-radius: 15px;
+}
+
+.contact-section {
+  background-color: #e9ecef;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .carousel-image {
+    height: 300px;
+  }
+
+  .destination-card img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .carousel-image {
+    height: 250px;
+  }
+}

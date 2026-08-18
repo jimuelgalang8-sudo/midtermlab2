@@ -1,0 +1,493 @@
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Explore Philippines</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">
+          🇵🇭 Explore Philippines
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#categories">Categories</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="hero">
+      <div class="container text-center">
+        <span class="badge bg-warning text-dark mb-3">
+          PHILIPPINE TOURIST DESTINATIONS
+        </span>
+
+        <h1 class="display-3 fw-bold">Explore the Beauty of the Philippines</h1>
+
+        <p class="lead">
+          Discover beautiful beaches, mountains, cities, and natural attractions
+          around the country.
+        </p>
+
+        <a href="#gallery" class="btn btn-primary btn-lg"> Explore Gallery </a>
+      </div>
+    </section>
+
+    <!-- ================= CAROUSEL ================= -->
+
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Featured Destinations</h2>
+
+      <div
+        id="destinationCarousel"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#destinationCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+
+          <button
+            type="button"
+            data-bs-target="#destinationCarousel"
+            data-bs-slide-to="1"
+          ></button>
+
+          <button
+            type="button"
+            data-bs-target="#destinationCarousel"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="1.jpg"
+              class="d-block w-100 carousel-image"
+              alt="Palawan"
+            />
+            <div class="carousel-caption">
+              <h3>Palawan</h3>
+              <p>Beautiful islands and crystal-clear waters.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img
+              src="tropical beach.jpg"
+              class="d-block w-100 carousel-image"
+              alt="Beach"
+            />
+            <div class="carousel-caption">
+              <h3>Beautiful Beaches</h3>
+              <p>Relax and enjoy the tropical scenery.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img
+              src="3.jpg"
+              class="d-block w-100 carousel-image"
+              alt="Mountain"
+            />
+            <div class="carousel-caption">
+              <h3>Nature</h3>
+              <p>Explore the natural beauty of the country.</p>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#destinationCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#destinationCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+
+    <section id="gallery" class="container my-5">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Philippine Destinations</h2>
+
+        <p class="text-muted">
+          Explore some amazing places in the Philippines.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="palawan.webp" class="card-img-top" alt="Palawan" />
+
+            <div class="card-body">
+              <h5 class="card-title">Palawan</h5>
+
+              <p class="card-text">
+                Known for its beautiful islands and clear waters.
+              </p>
+
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#palawanModal"
+              >
+                View Image
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="bohol.avif" class="card-img-top" alt="Bohol" />
+
+            <div class="card-body">
+              <h5 class="card-title">Bohol</h5>
+
+              <p class="card-text">Home of the famous Chocolate Hills.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="boracay.avif" class="card-img-top" alt="Boracay" />
+
+            <div class="card-body">
+              <h5 class="card-title">Boracay</h5>
+
+              <p class="card-text">Famous for its white sand beach.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="mountains.jpg" class="card-img-top" alt="Mountain" />
+
+            <div class="card-body">
+              <h5 class="card-title">Mountain Views</h5>
+
+              <p class="card-text">Enjoy peaceful mountain landscapes.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="tropical beach.jpg" class="card-img-top" alt="Beach" />
+
+            <div class="card-body">
+              <h5 class="card-title">Tropical Beach</h5>
+
+              <p class="card-text">Relax beside the beautiful sea.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3">
+          <div class="card destination-card h-100">
+            <img src="nature.jpg" class="card-img-top" alt="Nature" />
+
+            <div class="card-body">
+              <h5 class="card-title">Nature</h5>
+
+              <p class="card-text">Discover peaceful natural environments.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img
+              src="mountain views.jpg"
+              class="card-img-top"
+              alt="Mountains"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Mountain Adventure</h5>
+
+              <p class="card-text">Enjoy scenic mountain landscapes.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="forest.webp" class="card-img-top" alt="Forest" />
+
+            <div class="card-body">
+              <h5 class="card-title">Forest</h5>
+
+              <p class="card-text">
+                Explore green forests and natural scenery.
+              </p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="citylife.webp" class="card-img-top" alt="City" />
+
+            <div class="card-body">
+              <h5 class="card-title">City Life</h5>
+
+              <p class="card-text">
+                Experience the energy of Philippine cities.
+              </p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="ricefield.jpg" class="card-img-top" alt="Trees" />
+
+            <div class="card-body">
+              <h5 class="card-title">Green Landscape</h5>
+
+              <p class="card-text">Enjoy refreshing green landscapes.</p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="lakes.webp" class="card-img-top" alt="Lake" />
+
+            <div class="card-body">
+              <h5 class="card-title">Lakes</h5>
+
+              <p class="card-text">
+                Beautiful water landscapes for nature lovers.
+              </p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card destination-card h-100">
+            <img src="sunset.jpg" class="card-img-top" alt="Sunset" />
+
+            <div class="card-body">
+              <h5 class="card-title">Sunset</h5>
+
+              <p class="card-text">
+                Enjoy colorful sunsets and relaxing views.
+              </p>
+
+              <button class="btn btn-outline-primary">Explore</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section id="categories" class="category-section py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Categories</h2>
+
+        <div class="row text-center g-4">
+          <div class="col-12 col-md-4">
+            <div class="category-box p-4">
+              <h3>🏝️ Beaches</h3>
+              <p>Discover relaxing beaches and beautiful islands.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="category-box p-4">
+              <h3>🏔️ Mountains</h3>
+              <p>Explore mountains and amazing landscapes.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="category-box p-4">
+              <h3>🌳 Nature</h3>
+              <p>Experience the natural beauty of the Philippines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="container my-5">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6">
+          <h2 class="fw-bold">About This Website</h2>
+
+          <p>
+            Explore Philippines is a simple gallery website created to showcase
+            different destinations and beautiful landscapes.
+          </p>
+
+          <p>
+            This website demonstrates responsive web design using HTML, CSS, and
+            Bootstrap.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="about-box text-center p-5">
+            <h3>🇵🇭 Mabuhay!</h3>
+
+            <p>Discover. Explore. Enjoy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact-section py-5">
+      <div class="container text-center">
+        <h2 class="fw-bold">Contact</h2>
+
+        <p>Want to learn more about the Philippines?</p>
+
+        <button class="btn btn-primary">Contact Us</button>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-dark text-white text-center py-4">
+      <p class="mb-0">© GALANG, JIMUEL T - 2IT-C | Midterm lab 2</p>
+    </footer>
+
+    <!-- ================= MODAL ================= -->
+
+    <div class="modal fade" id="palawanModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Palawan</h5>
+
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <img src="1.jpg" class="img-fluid rounded" alt="Palawan" />
+
+            <h4 class="mt-3">Palawan</h4>
+
+            <p>
+              Palawan is known for its beautiful islands, beaches, clear waters,
+              and natural scenery. It is one of the destinations featured in
+              this gallery.
+            </p>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
